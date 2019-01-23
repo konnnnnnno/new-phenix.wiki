@@ -1,7 +1,11 @@
+- 要件定義  
+今野さん、ウィキに書く  
+
 - Wikiとは  
+- wikiを使うメリット  
 - Wikiの表記方法  
 - Wikiの種類  
-- Wikiサーバ構築  
+- Wikiサーバ構築  せきと
 excel設計書の代替になる！？？  
 
 プロジェクト管理ツール  
@@ -16,13 +20,15 @@ Issuesを活用してやってみる
 
 クラウド  
 aws  
-gcp  
+gcp  gce  せきと  
+azule  
 
 ruby  
 nodejs  
 mongoDB  
-react
+react  
 
 エディタ  
 visual studio code  
-
+こうださんにいつか教えてもらう  
+Atom  
