@@ -12,14 +12,16 @@ redmine
 
 githubの使い方  
 できること  
+Issuesを活用してやってみる  
 
-クラウド
-aws
-gcp
+クラウド  
+aws  
+gcp  
 
-ruby
-nodejs
-mongoDB
+ruby  
+nodejs  
+mongoDB  
 
-
+エディタ  
+visual studio code  
 
